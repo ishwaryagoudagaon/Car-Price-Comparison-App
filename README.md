@@ -55,6 +55,7 @@ Pandas 	Data cleaning and manipulation
 Streamlit 	Interactive web application
 CSV 	Dataset storage
 Git & GitHub 	Version control and project hosting
+```text
 📂 Project Structure
 
 car_price_app/
@@ -66,7 +67,12 @@ car_price_app/
 └── README.md
 └── .gitattributes
 └── Images
-└──── 
+└──── Overview_dashboard.png
+└──── Find_new_car.png
+└──── Matching_cars.png
+└──── compare_cars1.png
+└──── compare_cars2.png
+└──── compare_cars3.png
 
 
 
