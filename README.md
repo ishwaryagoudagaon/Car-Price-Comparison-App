@@ -65,6 +65,8 @@ car_price_app/
 └──inspect_car_details.ipynb
 └── README.md
 └── .gitattributes
+└── Images
+└──── 
 
 
 
